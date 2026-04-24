@@ -5,6 +5,8 @@
 This project focuses on insurance portfolio analytics: from loading and merging raw data to feature preparation, anomaly detection, and client/policy clustering.  
 The goal is to build interpretable segments and provide practical, data-driven insights based on visualizations and descriptive analysis.
 
+Note: Comments and outputs in the Jupyter notebooks are in Russian.
+
 ## Project Structure
 
 - `Data_loading.ipynb` — data ingestion from multiple sources, format harmonization, currency conversion, and assembly of a unified dataset.
@@ -117,12 +119,12 @@ Core attributes of the final analytical table (used in preparation and clusterin
 ### Visual results
 
 
-![Cluster sizes and gender shares](images/male-female ratio and cluster sizes.png)
+![Cluster sizes and gender shares](images/composition_size_clusters.png)
 
-![Age distribution by cluster](images/distribution of ages by clusters.png)
+![Age distribution by cluster](images/age_distribution.png)
 
-![Price distribution by cluster](images/distribution of prices by clusters.png)
+![Price distribution by cluster](images/prices_distribution.png)
 
-![Insured amount distribution by cluster](images/distribution of insurance payment amounts by clusters.png)
+![Insured amount distribution by cluster](images/payment_distribution.png)
 
-![Loss payout distribution by cluster](images/distribution of loss payments by clusters.png)
+![Loss payout distribution by cluster](images/loss_payments_distribution.png)
